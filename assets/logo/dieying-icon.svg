@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1024 1024" width="1024" height="1024">
+  <title>叠影 Dieying</title>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#22252E"/>
+      <stop offset="1" stop-color="#0E1015"/>
+    </linearGradient>
+    <linearGradient id="warm" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#FF8A4C"/>
+      <stop offset="1" stop-color="#F2452F"/>
+    </linearGradient>
+    <linearGradient id="cool" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#3FC6D8"/>
+      <stop offset="1" stop-color="#1C7FB8"/>
+    </linearGradient>
+    <path id="play" d="M225 334Q225 270 280 302L590 480Q645 512 590 544L280 722Q225 754 225 690Z"/>
+    <clipPath id="front"><use xlink:href="#play" x="165"/></clipPath>
+  </defs>
+  <rect width="1024" height="1024" rx="228" fill="url(#bg)"/>
+  <use xlink:href="#play" x="165" fill="url(#cool)"/>
+  <use xlink:href="#play" fill="url(#warm)"/>
+  <g clip-path="url(#front)"><use xlink:href="#play" fill="#FFF3DF"/></g>
+</svg>
